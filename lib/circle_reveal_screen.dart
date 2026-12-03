@@ -82,8 +82,8 @@ class _CircleRevealScreenState extends State<CircleRevealScreen>
               nextBackgroundColor: nextPage.backgroundColor,
               circleCenterFinder: (Size size) =>
                   Offset(circlePositionLeft, circlePositionTop),
-              transitionPercent: animationValue,
               baseCircleRadius: circleRadius,
+              transitionPercent: animationValue,
             ),
             size: size,
           ),
